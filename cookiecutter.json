@@ -1,0 +1,9 @@
+{
+  "project_name": "myapp",
+  "project_slug": "myapp",
+  "module_name": "github.com/user/myapp",
+  "author_name": "Author Name",
+  "author_email": "author@example.com",
+  "app_name": "myapp",
+  "app_port": "8080"
+}
